@@ -6,5 +6,7 @@ export default defineConfig({
   plugins: [
     react(),
     tailwindcss(),
+  
   ],
+  base: "/cv_react_vite_enrico",
 })
