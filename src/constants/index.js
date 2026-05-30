@@ -18,14 +18,14 @@ const navLinks = [
 ];
 
 const words = [
-  { text: "Ideias", imgPath: "/assets/public/images/ideas.svg" },
-  { text: "Conceitos", imgPath: '/assets/public/images/concepts.svg' },
-  { text: "Designs", imgPath: '/assets/public/images/designs.svg' },
-  { text: "Códigos", imgPath: "/assets/public/images/code.svg" },
-  { text: "Ideias", imgPath: "/assets/public/images/ideas.svg" },
-  { text: "Conceitos", imgPath: '/assets/public/images/concepts.svg' },
-  { text: "Designs", imgPath: '/assets/public/images/designs.svg' },
-  { text: "Códigos", imgPath: '/assets/public/images/code.svg' },
+  { text: "Ideias", imgPath: "/images/ideas.svg" },
+  { text: "Conceitos", imgPath: '/images/concepts.svg' },
+  { text: "Designs", imgPath: '/images/designs.svg' },
+  { text: "Códigos", imgPath: "/images/code.svg" },
+  { text: "Ideias", imgPath: "/images/ideas.svg" },
+  { text: "Conceitos", imgPath: '/images/concepts.svg' },
+  { text: "Designs", imgPath: '/images/designs.svg' },
+  { text: "Códigos", imgPath: '/images/code.svg' },
 ];
 
 const counterItems = [
@@ -37,56 +37,56 @@ const counterItems = [
 
 const logoIconsList = [
   {
-    imgPath: "/assets/public/images/logos/logoExcel.png",
+    imgPath: "/images/logos/logoExcel.png",
   },
   {
-    imgPath: "/assets/public/images/logos/logoPowerBi.png",
+    imgPath: "/images/logos/logoPowerBi.png",
   },
   {
-    imgPath: "/assets/public/images/logos/logoSap.png",
+    imgPath: "/images/logos/logoSap.png",
   },
   {
-    imgPath: "/assets/public/images/logos/logosenai.png",
+    imgPath: "/images/logos/logosenai.png",
   },
   {
-    imgPath: "/assets/public/images/logos/python.svg",
+    imgPath: "/images/logos/python.svg",
   },
   {
-    imgPath: "/assets/public/images/logos/react.png",
+    imgPath: "/images/logos/react.png",
   },
   {
-    imgPath: "/assets/public/images/logos/company-logo-2.png",
+    imgPath: "/images/logos/company-logo-2.png",
   },
   {
-    imgPath: "/assets/public/images/logos/logo.revit.png",
+    imgPath: "/images/logos/logo.revit.png",
   },
   {
-    imgPath: "/assets/public/images/logos/logoWord.jpg",
+    imgPath: "/images/logos/logoWord.jpg",
   },
   {
-    imgPath: "/assets/public/images/logos/logoPowerpoint.jpg",
+    imgPath: "/images/logos/logoPowerpoint.jpg",
   },
   {
-    imgPath: "/assets/public/images/logos/sketchuplogo.png",
+    imgPath: "/images/logos/sketchuplogo.png",
   },
   {
-    imgPath: "/assets/public/images/logos/Autocad.logo.png",
+    imgPath: "/images/logos/Autocad.logo.png",
   },
 ];
 
 const abilities = [
   {
-    imgPath: "/assets/public/images/seo.png",
+    imgPath: "/images/seo.png",
     title: "Foco na Qualidade",
     desc: "Entregar resultados de alta qualidade, mantendo a atenção a cada detalhe.",
   },
   {
-    imgPath: "/assets/public/images/chat.png",
+    imgPath: "/images/chat.png",
     title: "Comunicação",
     desc: "Uma das etapas mais importantes para garantir uma excelente entrega de resultados.",
   },
   {
-    imgPath: "/assets/public/images/time.png",
+    imgPath: "/images/time.png",
     title: "Entrega no Prazo",
     desc: "Garantir que os projetos sejam concluídos dentro do prazo, com qualidade e atenção aos detalhes.",
   },
@@ -95,54 +95,54 @@ const abilities = [
 const techStackImgs = [
   {
     name: "Excel",
-    imgPath: "/assets/public/images/logos/logoExcel.png",
+    imgPath: "/images/logos/logoExcel.png",
   },
   {
     name: "PowerBI",
-    imgPath: "/assets/public/images/logos/iconePbi.png",
+    imgPath: "/images/logos/iconePbi.png",
   },
   {
     name: "SAP",
-    imgPath: "/assets/public/images/logos/logoSap.png",
+    imgPath: "/images/logos/logoSap.png",
   },
   {
     name: "Word",
-    imgPath: "/assets/public/images/logos/logoWord.jpg",
+    imgPath: "/images/logos/logoWord.jpg",
   },
   {
     name: "AutoCad 2D e 3D",
-    imgPath: "/assets/public/images/logos/iconeAuto.jpg",
+    imgPath: "/images/logos/iconeAuto.jpg",
   },
 ];
 
 const techStackIcons = [
   {
     name: "React Developer",
-    modelPath: "/assets/public/models/react_logo-transformed.glb",
+    modelPath: "/models/react_logo-transformed.glb",
     scale: 1,
     rotation: [0, 0, 0],
   },
   {
     name: "Python Developer",
-    modelPath: "/assets/public/models/python-transformed.glb",
+    modelPath: "/models/python-transformed.glb",
     scale: 0.8,
     rotation: [0, 0, 0],
   },
   {
     name: "Backend Developer",
-    modelPath: "/assets/public/models/node-transformed.glb",
+    modelPath: "/models/node-transformed.glb",
     scale: 5,
     rotation: [0, -Math.PI / 2, 0],
   },
   {
     name: "Interactive Developer",
-    modelPath: "/assets/public/models/three.js-transformed.glb",
+    modelPath: "/models/three.js-transformed.glb",
     scale: 0.05,
     rotation: [0, 0, 0],
   },
   {
     name: "Project Manager",
-    modelPath: "/assets/public/models/git-svg-transformed.glb",
+    modelPath: "/models/git-svg-transformed.glb",
     scale: 0.05,
     rotation: [0, -Math.PI / 4, 0],
   },
@@ -152,8 +152,8 @@ const expCards = [
   {
     review:
       "Atuação Estratégica: Designado para missão como Analista de SAP, atuando diretamente com o corpo gerencial na interpretação de dados operacionais e suporte à tomada de decisão.Domínio Técnico (Em desenvolvimento): Participação no programa 'Olhando para o Futuro' para especialização em nível de Operador III, focando no controle de variáveis críticas do chocolate (têmpera, descristalização e estabilidade térmica).Eficiência e Custos (Projeto White Belt): Responsável por projeto de melhoria contínua focado na análise de rentabilidade de insumos. O estudo visa otimizar o uso de adições para reduzir o consumo excedente de massa Baton Leite, impactando diretamente na redução do custo fixo da unidade.Visão Analítica: Transição do perfil operacional para um olhar voltado à performance, utilizando a vivência em campo para alimentar análises de variações de uso e produtividade.",
-    imgPath: '/assets/public/images/logos/nestle.png',
-    logoPath: '/assets/public/images/logos/logonestle.jpg',
+    imgPath: '/images/logos/nestle.png',
+    logoPath: '/images/logos/logonestle.jpg',
     title: "Nestlé/Garoto - Missão Analista de SAP / Olhando Para o Futuro: Operador III",
     date: "Abril 2024 - Presente",
     responsibilities: [
@@ -168,8 +168,8 @@ const expCards = [
   {
     review:
       "Minha jornada na Nestlé começou no coração da operação: a linha de embalagem. Foi onde tive meu primeiro contato com a dinâmica de uma produção de grande escala, o que despertou meu interesse pela excelência operacional. Em poucos meses, dominei o funcionamento dos equipamentos e a gestão documental do setor, assumindo a responsabilidade pelos lançamentos no sistema DMO. Essa experiência foi o alicerce necessário para desenvolver a disciplina e o rigor técnico que carrego hoje em minhas funções analíticas.",
-    imgPath: '/assets/public/images/logos/nestle.png',
-    logoPath: '/assets/public/images/logos/logonestle.jpg',
+    imgPath: '/images/logos/nestle.png',
+    logoPath: '/images/logos/logonestle.jpg',
     title: "Nestlé/Garoto - Auxiliar-Embalagem",
     date: "Dezembro 2023 - Abril 2024",
     responsibilities: [
@@ -182,8 +182,8 @@ const expCards = [
   {
     review:
       "Vendas e Consultoria Técnica: Responsável pelo atendimento presencial e via WhatsApp, realizando o cálculo técnico de materiais para construção (m² para pisos, cubagem de cimento e rendimento de argamassa), garantindo a compra precisa e a satisfação do cliente. Comunicação e Negociação: Desenvolvimento de habilidades avançadas de comunicação e atendimento ao público, focadas em entender a necessidade do cliente e oferecer a melhor solução para a obra. Logística e Conferência: Atuação na conferência e devolução de mercadorias, além da entrega de materiais no balcão, garantindo que o produto físico estivesse em total conformidade com o pedido.Gestão de Estoque (Aprendizado): Início da trajetória como Aprendiz, sendo responsável pela organização estratégica de corredores e manutenção do layout da loja para melhor experiência do consumidor.",
-    imgPath: '/assets/public/images/logos/logoNilo.jpg',
-    logoPath: '/assets/public/images/logos/nilo.jpg',
+    imgPath: '/images/logos/logoNilo.jpg',
+    logoPath: '/images/logos/nilo.jpg',
     title: "Depósito Nilo - Materiais p/ Construção : Aprendiz/Estoquista - Conferente - Vendedor",
     date: "Agosto 2019 - Novembro 2023",
     responsibilities: [
@@ -198,15 +198,15 @@ const expCards = [
 const expLogos = [
   {
     name: "logo1",
-    imgPath: "/assets/public/images/logo1.png",
+    imgPath: "/images/logo1.png",
   },
   {
     name: "logo2",
-    imgPath: "/assets/public/images/logo2.png",
+    imgPath: "/images/logo2.png",
   },
   {
     name: "logo3",
-    imgPath: "/assets/public/images/logo3.png",
+    imgPath: "/images/logo3.png",
   },
 ];
 
@@ -216,42 +216,42 @@ const testimonials = [
     mentions: "@senaitaubate",
     review:
       "Análise e Desenvolvimento de Sistemas. - Em andamento",
-    imgPath: "/assets/public/images/logos/senaifacul.png",
+    imgPath: "/images/logos/senaifacul.png",
   },
   {
     name: "Formação Acadêmica: Técnico",
     mentions: "@etecmachadodeassis",
     review:
       "Mecânica Industrial. Concluído",
-    imgPath: "/assets/public/images/logos/etec.logo.webp",
+    imgPath: "/images/logos/etec.logo.webp",
   },
   {
     name: "Curso: Microsoft PowerBi",
     mentions: "@senaisjc",
     review:
       "Hard Skill em Microsoft PowerBI. - 2025",
-    imgPath: "/assets/public/images/logos/senai.logo.png",
+    imgPath: "/images/logos/senai.logo.png",
   },
   {
     name: "Curso: Fundamentos do Python ",
     mentions: "@senaipindamonhangaba",
     review:
       "Soft Skill em Fundamentos do Python 1 (cisco). - 2025",
-    imgPath: "/assets/public/images/logos/senai.logo.png",
+    imgPath: "/images/logos/senai.logo.png",
   },
   {
     name: "Curso: I.A Generativa",
     mentions: "@senaitaubate",
     review:
       "Soft Skill em Fundamentos de Inteligência Artificial Generativa - Google Cloud. - 2026",
-    imgPath: "/assets/public/images/logos/senai.logo.png",
+    imgPath: "/images/logos/senai.logo.png",
   },
   {
     name: "Curso: Excel & Dashboard",
     mentions: "@laseridiomas&microcad",
     review:
       "Excel/Dashboard básico e intermediário. - 2016",
-    imgPath: "/assets/public/images/logos/laser.jpg",
+    imgPath: "/images/logos/laser.jpg",
   },
 
    {
@@ -259,7 +259,7 @@ const testimonials = [
     mentions: "@etecmachadodeassis",
     review:
       "AutoCad 2D e 3D inicio ao intermediário. - 2020 - 2022",
-    imgPath: "/assets/public/images/logos/etec.logo.webp",
+    imgPath: "/images/logos/etec.logo.webp",
   },
   
    {
@@ -267,7 +267,7 @@ const testimonials = [
     mentions: "@brasiltreina",
     review:
       "Pacote Office (Word, PowerPoint e Excel). - 2015",
-    imgPath: "/assets/public/images/logos/laser.jpg",
+    imgPath: "/images/logos/laser.jpg",
   },
   
    {
@@ -275,56 +275,56 @@ const testimonials = [
     mentions: "@ebac",
     review:
       "Introdução à Programação - 2024",
-    imgPath: "/assets/public/images/logos/ebac.png",
+    imgPath: "/images/logos/ebac.png",
   },
      {
     name: "Curso: Profissão: Ti do Zero ao Pro",
     mentions: "@ebac",
     review:
       "Profissão: Ti do Zero ao Pro - 2024",
-    imgPath: "/assets/public/images/logos/ebac.png",
+    imgPath: "/images/logos/ebac.png",
   },
      {
     name: "Curso: Plano de Carreira",
     mentions: "@ebac",
     review:
       "Plano de Carreira - 2025",
-    imgPath: "/assets/public/images/logos/ebac.png",
+    imgPath: "/images/logos/ebac.png",
   },
      {
     name: "Curso: Inteligência Artificial",
     mentions: "@ebac",
     review:
       "I.A - 2025",
-    imgPath: "/assets/public/images/logos/ebac.png",
+    imgPath: "/images/logos/ebac.png",
   },
     {
     name: "Curso: Extending cloud solutions with SAP",
     mentions: "@sapmylearning",
     review:
       "Extending cloud solutions with SAP Cloud Applications Studio - 2026",
-    imgPath: "/assets/public/images/logos/logosap.png",
+    imgPath: "/images/logos/logosap.png",
   },
     {
     name: "Curso: Extending SAP Sales and Service Cloud ",
     mentions: "@sapmylearning",
     review:
       "Extending SAP Sales and Service Cloud with SAP Cloud Applications Studio - 2026",
-    imgPath: "/assets/public/images/logos/logosap.png",
+    imgPath: "/images/logos/logosap.png",
   },
     {
     name: "Curso: Inglês ",
     mentions: "@easyenglish_dani",
     review:
       "Inglês básico - 2025 - 2026",
-    imgPath: "/assets/public/images/logos/easy.logo.jpg",
+    imgPath: "/images/logos/easy.logo.jpg",
   },
     {
     name: "Curso: Espanhol ",
     mentions: "@easyenglish_dani",
     review:
       "Espanhol básico - 2026",
-    imgPath: "/assets/public/images/logos/easy.logo.jpg",
+    imgPath: "/images/logos/easy.logo.jpg",
     
   },
    {
@@ -332,7 +332,7 @@ const testimonials = [
     mentions: "@esapmylearning",
     review:
       "Introducing SAP ABAP Platform Fundamentals - Record of Achievement - 2026",
-    imgPath: "/assets/public/images/logos/logosap.png",
+    imgPath: "/images/logos/logosap.png",
     
   },
   {
@@ -340,7 +340,7 @@ const testimonials = [
     mentions: "@esapmylearning",
     review:
       "Badge",
-    imgPath: "/assets/public/images/logos/badgeSAP.png",
+    imgPath: "/images/logos/badgeSAP.png",
     
   },
   {
@@ -348,7 +348,7 @@ const testimonials = [
     mentions: "@esapmylearning",
     review:
       "Badge",
-    imgPath: "/assets/public/images/logos/badgeSAP3.png",
+    imgPath: "/images/logos/badgeSAP3.png",
     
   },
   {
@@ -356,7 +356,7 @@ const testimonials = [
     mentions: "@cisco",
     review:
       "Badge",
-    imgPath: "/assets/public/images/logos/badgePy.png",
+    imgPath: "/images/logos/badgePy.png",
     
   },
    {
@@ -364,7 +364,7 @@ const testimonials = [
     mentions: "@cisco",
     review:
       "Badge",
-    imgPath: "/assets/public/images/logos/badgeLinux.png",
+    imgPath: "/images/logos/badgeLinux.png",
     
   },
 

@@ -2,8 +2,8 @@ import { useGLTF, useTexture } from '@react-three/drei'
 import { EffectComposer, SelectiveBloom } from '@react-three/postprocessing';
 import * as THREE from 'three';
 export function Room(props) {
-  const matcapTexture = useTexture('/assets/public/images/textures/mat1.png');
-  const { nodes, materials } = useGLTF('/assets/public/models/optimized-room.glb')
+  const matcapTexture = useTexture('/images/textures/mat1.png');
+  const { nodes, materials } = useGLTF('/models/optimized-room.glb')
 
   const curtainMaterial = new THREE.MeshPhongMaterial({ 
     color: '#d90429'
@@ -53,4 +53,4 @@ export function Room(props) {
   )
 }
 
-useGLTF.preload('/assets/public/models/optimized-room.glb')
+useGLTF.preload('/models/optimized-room.glb')

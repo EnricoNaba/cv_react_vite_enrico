@@ -65,7 +65,7 @@ const ShowcaseSection = () => {
                     {/*LEFT */}
                     <div className='first-project-wrapper' ref={PowerBiRef}>
                         <div className='image-wrapper'>
-                            <img src='/assets/public/images/PbiNestle.png' alt='PowerBi' className='w-1900 h-full object-contain object-center' />
+                            <img src='/images/PbiNestle.png' alt='PowerBi' className='w-1900 h-full object-contain object-center' />
                         </div>
                         <div className='text-content'>
                             <h2>Dashboard Executivo: Controle do Programa "Perda Zero"📊📉</h2>
@@ -80,7 +80,7 @@ const ShowcaseSection = () => {
                     <div className='project-list-wrapper overflow-hidden'>
                         <div className='project' ref={projetoglutaoRef}>
                             <div className='image-wrapper bg-[#ffefdb]'>
-                                <img src='/assets/public/images/projetoglutao.png' alt='APP Glutão' />
+                                <img src='/images/projetoglutao.png' alt='APP Glutão' />
                             </div>
                             <h2>Web App de Delivery "Single-Store" (Iniciativa Acadêmica)🍔🍽️</h2>
                             <p>Arquitetura Vanilla Web: Criação de protótipo funcional de E-commerce gastronômico utilizando HTML5 semântico, CSS3 (Grid/Flexbox) e JavaScript puro.
@@ -92,7 +92,7 @@ const ShowcaseSection = () => {
 
                         <div className='project' ref={donkeyRef}>
                             <div className='image-wrapper bg-[#ffe7eb]'>
-                                <img src='/assets/public/images/projeto.donkey.png' alt='Game Donkey' />
+                                <img src='/images/projeto.donkey.png' alt='Game Donkey' />
                             </div>
                             <h2> Donkey Gong: Meu Primeiro Jogo Retro em JavaScript! 🕹️</h2>
                             <p>Desenvolvimento de um jogo de plataforma (Infinite Runner) do zero utilizando apenas JavaScript Vanilla e HTML5 Canvas, sem engines de terceiros.
