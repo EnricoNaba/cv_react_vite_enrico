@@ -8,5 +8,5 @@ export default defineConfig({
     tailwindcss(),
   
   ],
-  base: "/cv_react_vite_enrico",
+ 
 })
